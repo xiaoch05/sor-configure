@@ -3950,6 +3950,10 @@ pairs:
         pool: "0x8e7c8fe5cb1d2775241e10c184978f98c4e7885b363365ace959814f2b8c51ba"
       - protocol: uniswapv4
         pool: "0xe096be9b4c427682e5b5bcb63c30e2ffa59dbbc5e5fa49cf2a0fc505f9dedff1"
+      - protocol: algebrav3-like
+        pool: "0x9646684b5a2be6dc024ed60b8383be3650e56f4e"
+        factory: "0x44b7fbd4d87149efa5347c451e74b9fd18e89c55"
+        plugin: "0xd088367429f2450cb0b0b0d806ee5c728090d391"
   - token0: "0x163f8c2467924be0ae7b5347228cabf260318753"
     token1: "0xd4419c2d3daa986dc30444fa333a846be44fd1eb"
     routers:
@@ -5885,6 +5889,9 @@ pairs:
         pool: "0xcc14c28101e1b266bb4db1ccd5a6a740edf8665a0b3e623dfb8f0e060432d642"
       - protocol: uniswapv4
         pool: "0xfd13d9de8164cab18cc85ce981b22b5a4d1b10a90bad4b1bc7cf58469fcffc9c"
+      - protocol: algebrav3-like
+        pool: "0xdc7c280063812eef49bfba36c16c629b42b49609"
+        factory: "0x44b7fbd4d87149efa5347c451e74b9fd18e89c55"
   - token0: "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599"
     token1: "0x468156a1187cf4cd8f009a59772f96a5287d1cc0"
     routers:
@@ -5935,6 +5942,9 @@ pairs:
         pool: "0xe8a1f39c16eea2844e98f951d711bb4bb31557ad"
       - protocol: uniswapv4
         pool: "0x5791b454341cda5a501956623095896e73d6861a03e41f9a104798e66ad1031f"
+      - protocol: algebrav3-like
+        pool: "0x06008a785bb761476bc5ade0c3da3e4af62ef5b1"
+        factory: "0x44b7fbd4d87149efa5347c451e74b9fd18e89c55"
   - token0: "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599"
     token1: "0x6982508145454ce325ddbe47a25d4ec3d2311933"
     routers:
@@ -6153,6 +6163,10 @@ pairs:
         pool: "0x54c72c46df32f2cc455e84e41e191b26ed73a29452cdd3d82f511097af9f427e"
       - protocol: uniswapv4
         pool: "0x599326d9cd5e1ea0893305c87d5ec3199e7f05e94d72159f35dea381479a615e"
+      - protocol: algebrav3-like
+        pool: "0x58ea2b8bf48e049646d9eaf8182fd649ab967cf4"
+        factory: "0xd1bf4a24dc17da21410a7b047471e191ea538d43"
+        plugin: "0xda59bf37e9f2a8588971d617f0c5dbce3722bdd6"
   - token0: "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599"
     token1: "0xc1abb8c93be6811affc70675b0432926c4bfbb5d"
     routers:
@@ -6207,6 +6221,10 @@ pairs:
         pool: "0x82c9bab7ff5da2562233387461a0d6b41b3c8ae3c32b617fa8bef333950b451f"
       - pool: "0xbf8fc52a30d6500e86c681f082d3524e35fb4ceb21ded8c13c6ce3968690adc6"
         protocol: uniswapv4
+      - protocol: algebrav3-like
+        pool: "0xab850984c05bd5581f4f6e4bbff9d8cc3d8273d9"
+        factory: "0x44b7fbd4d87149efa5347c451e74b9fd18e89c55"
+        plugin: "0x29aff148aeadab985b3d13dc0d9a965aa106ae5e"
   - token0: "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599"
     token1: "0xcedbea37c8872c4171259cdfd5255cb8923cf8e7"
     routers:
@@ -6244,6 +6262,10 @@ pairs:
       - pool: "0x40ab23e8f571bf19a85605b9638e50cc25a256ec"
         protocol: algebrav3-like
         factory: "0x44b7fbd4d87149efa5347c451e74b9fd18e89c55"
+      - protocol: algebrav3-like
+        pool: "0x0572cf85ef493c9621e11821f2c739693f32f27f"
+        factory: "0xd1bf4a24dc17da21410a7b047471e191ea538d43"
+        plugin: "0x8f40186739bfcb1186a2884e50daa00266d85f9c"
       - protocol: uniswapv3
         pool: "0x56534741cd8b152df6d48adf7ac51f75169a83b2"
       - protocol: uniswapv3
@@ -6275,6 +6297,10 @@ pairs:
         fee: "0x004189374bc6a7f0"
         extension: "0x0000000000000000000000000000000000000000"
         pool_type_config: "0x8000137c"
+      - protocol: algebrav3-like
+        pool: "0x76a278bd71f566ee6ba2fe438f6099c8d8f98f43"
+        factory: "0xfb8ed3485efa29a0e4bed93351dd51b59fc4b0f0"
+        plugin: "0xe5e0235245e3c05f66447a513c4e4e673805964b"
   - token0: "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599"
     token1: "0xe2976a66e8cef3932cdaeb935e114dcd5ce20f20"
     routers:
@@ -10603,6 +10629,13 @@ pairs:
     routers:
       - pool: "0x412d0e31790d77b6e7a7872a9fd6967b6e640229"
         protocol: standard-4626
+  - token0: "0x413c2e8798a14479ebc9b7f2668a2ec91eeb58cd"
+    token1: "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+    routers:
+      - protocol: algebrav3-like
+        pool: "0x68bf9c9478aab314d3aaddd77c80929e64b18dd9"
+        factory: "0xfb8ed3485efa29a0e4bed93351dd51b59fc4b0f0"
+        plugin: "0xf0c321b50439d221e5e97ad4ff4f63d7877e3386"
   - token0: "0x414253df5f34feb5cd158a50e31af83cdefd0e3c"
     token1: "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
     routers:
@@ -11510,6 +11543,10 @@ pairs:
         protocol: uniswapv4
       - protocol: uniswapv4
         pool: "0xcc708109490fc52a42a73adc891367b617255164f35eb575fb428b6cd27c2663"
+      - protocol: algebrav3-like
+        pool: "0xeab18950963d9ddcf61fcf2919661d02bf6d0cf7"
+        factory: "0xd265f57c36ac60d3f7931ec5c7396966f0c246a7"
+        plugin: "0x33dc65dbe226835936312e68d6a3c4e5db67a64c"
   - token0: "0x45804880de22913dafe09f4980848ece6ecbaf78"
     token1: "0xa1aa371e450c5aee7fff259cbf5cca9384227272"
     routers:
@@ -11539,6 +11576,9 @@ pairs:
         pool: "0x5ae4a0bef73aa2b6aaf3eda79f745da191c0c9294743b4d5f58a1eee13058eff"
       - pool: "0x940402a89d69e6403a4138d0cca6340f839882034a8649b41cb6bef652ee1095"
         protocol: uniswapv4
+      - protocol: algebrav3-like
+        pool: "0x46dea87820524348182415f153cc6178888f79be"
+        factory: "0x44b7fbd4d87149efa5347c451e74b9fd18e89c55"
   - token0: "0x45804880de22913dafe09f4980848ece6ecbaf78"
     token1: "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
     routers:
@@ -12765,6 +12805,14 @@ pairs:
         protocol: uniswapv4
       - pool: "0xaae9da4a878406eb1de54efac30e239fd56d54fb8051e59f6fee529bc9609b3b"
         protocol: uniswapv4
+      - protocol: algebrav3-like
+        pool: "0xb62625523ac146cc809511dfd82dbb8637db5c96"
+        factory: "0xfb8ed3485efa29a0e4bed93351dd51b59fc4b0f0"
+        plugin: "0x0b257a01e36140af4e18adff21877e71cd2d5dd3"
+      - protocol: algebrav3-like
+        pool: "0x4908d3c000a602529b1b21fcb37ddbaa8ef21216"
+        factory: "0x44b7fbd4d87149efa5347c451e74b9fd18e89c55"
+        plugin: "0x031ee6d4f78b9b8e23a236efc639742c646057e7"
   - token0: "0x4c9edd5852cd905f086c759e8383e09bff1e68b3"
     token1: "0xe343167631d89b6ffc58b88d6b7fb0228795491d"
     routers:
@@ -13699,6 +13747,10 @@ pairs:
         pool: "0x65640a77f15c44d43d7e71670ff5b0f7c6a57f08d3d54ddceaac383b70516988"
       - protocol: uniswapv4
         pool: "0xb2b5618903d74bbac9e9049a035c3827afc4487cde3b994a1568b050f4c8e2e4"
+      - protocol: algebrav3-like
+        pool: "0xc0cf00079741ab9db6aceb5f7fe2f69c243c1aae"
+        factory: "0xfb8ed3485efa29a0e4bed93351dd51b59fc4b0f0"
+        plugin: "0x6850478aa438a25aadee86d6d1df1fdc7bdec100"
   - token0: "0x514910771af9ca656af840dff83e8264ecf986ca"
     token1: "0xd4419c2d3daa986dc30444fa333a846be44fd1eb"
     routers:
@@ -17159,6 +17211,9 @@ pairs:
         pool: "0xc5c7c21f4e60770ca5991a8832127a40f5236f73"
       - protocol: uniswapv4
         pool: "0x69c36d29eb9d2eb3546ab0906de9e7fe56827a358d1f5a3518f2737d33df2903"
+      - pool: "0xe9930ea69fcd58e73261be38e1c5c13c290b391b"
+        protocol: algebrav3-like
+        factory: "0x44b7fbd4d87149efa5347c451e74b9fd18e89c55"
   - token0: "0x68749665ff8d2d112fa859aa293f07a622782f38"
     token1: "0xd5d6840ed95f58faf537865dca15d5f99195f87a"
     routers:
@@ -17167,6 +17222,10 @@ pairs:
   - token0: "0x68749665ff8d2d112fa859aa293f07a622782f38"
     token1: "0xdac17f958d2ee523a2206206994597c13d831ec7"
     routers:
+      - protocol: algebrav3-like
+        pool: "0xed1050e2fe96f7327dc659613c79e41458e9cf05"
+        factory: "0x44b7fbd4d87149efa5347c451e74b9fd18e89c55"
+        plugin: "0x1d6ad60a07f670c48569cb232d1847132e5cb618"
       - protocol: uniswapv3
         pool: "0x43dc43100a97a6eb2d89fab8d27a15fb8e2ea0cf"
       - protocol: uniswapv3
@@ -19217,6 +19276,10 @@ pairs:
         a_precision: 1
       - protocol: uniswapv4
         pool: "0xf6e8088529094bc485561fa2a03e3d19c9a60f5d99a997e8fe16ab4ca2db277a"
+      - protocol: algebrav3-like
+        pool: "0x6be75502140f9705a6f68a1fc57f902c0a743a4f"
+        factory: "0xfb8ed3485efa29a0e4bed93351dd51b59fc4b0f0"
+        plugin: "0x7a38bb98cf39d6009843a32c3642b4987abfd785"
   - token0: "0x6b175474e89094c44da98b954eedeac495271d0f"
     token1: "0xdc035d45d973e3ec169d2276ddab16f1e407384f"
     routers:
@@ -22058,6 +22121,10 @@ pairs:
         pool: "0xd340b57aacdd10f96fc1cf10e15921936f41e29c"
       - pool: "0x1d5b2949ece8754c2d736991c62c5162bd144f497b2212182401b9bae77e2d76"
         protocol: uniswapv4
+      - protocol: algebrav3-like
+        pool: "0x80c37913149887310ff7f9c978856beae28f04e1"
+        factory: "0xfb8ed3485efa29a0e4bed93351dd51b59fc4b0f0"
+        plugin: "0x511fe7bb8a0c0868e45b284bbc9a2fdf1af965c9"
   - token0: "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0"
     token1: "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
     routers:
@@ -22331,6 +22398,10 @@ pairs:
         pool: "0xd1a94ee7e5c1db913ece2db4b671be4b30ba81bf6060cf6d9487c428182cf153"
       - protocol: uniswapv4
         pool: "0xd790576b49a17562cd29054c4dd79d3c3fa17aeb14432cd9c20dc3b382f5042c"
+      - protocol: algebrav3-like
+        pool: "0x177f07c0843776b2a6342ed6c488af64e6f2fd65"
+        factory: "0xfb8ed3485efa29a0e4bed93351dd51b59fc4b0f0"
+        plugin: "0x580e4fe61c6551b3794c5d0de94fbc0c699a6e6a"
   - token0: "0x808507121b80c02388fad14726482e061b8da827"
     token1: "0xdac17f958d2ee523a2206206994597c13d831ec7"
     routers:
@@ -28024,6 +28095,9 @@ pairs:
   - token0: "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
     token1: "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
     routers:
+      - protocol: algebrav3-like
+        pool: "0x7219cad4953aaa39b1bbc74c3679d9579d9d8bdd"
+        factory: "0xfb8ed3485efa29a0e4bed93351dd51b59fc4b0f0"
       - pool: "0x07414ebdb97460b1ef24214804a22bf86db9faae"
         protocol: uniswapv2-standard
       - pool: "0x1321228815fcf38b75356760db800c7becc7731f"
@@ -28172,6 +28246,13 @@ pairs:
         pool: "0xf52618f97a6b2dfce761416efe80f165debce8af06bcede7c0689e85a19cd9a1"
       - protocol: uniswapv4
         pool: "0xfceaac54bb2ec10fd67fb8546549d6057c34d7243cdb8c51e0c5264b8ec55f58"
+      - protocol: algebrav3-like
+        pool: "0x152cfc187a0c0695eb946c3a2f0a8c6604f0026d"
+        factory: "0xd1bf4a24dc17da21410a7b047471e191ea538d43"
+      - protocol: algebrav3-like
+        pool: "0xb3de912462955182f7c7f9ca5d9573cdb38512c1"
+        factory: "0xd265f57c36ac60d3f7931ec5c7396966f0c246a7"
+        plugin: "0x2a48b89116f1181f68dfd75e5c035dbb9e4bf43f"
   - token0: "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
     token1: "0xc08512927d12348f6620a698105e1baac6ecd911"
     routers:
@@ -28678,6 +28759,10 @@ pairs:
         protocol: bebop
       - protocol: uniswapv4
         pool: "0x7067a500ad68cf5129b957fa62c97042cddccaa15d16cb91e3720d97971109bb"
+      - protocol: algebrav3-like
+        pool: "0x26c433703ef0b59155a9e334336198dd41626a89"
+        factory: "0xd1bf4a24dc17da21410a7b047471e191ea538d43"
+        plugin: "0xbba01bc8bc1a30dcf6ce4044e7c0cbfbae141df7"
   - token0: "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
     token1: "0xcc07e7c4e5e35affd47b351e420a22c667d7f83d"
     routers:
@@ -29247,6 +29332,12 @@ pairs:
   - token0: "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
     token1: "0xdac17f958d2ee523a2206206994597c13d831ec7"
     routers:
+      - protocol: algebrav3-like
+        pool: "0x7a6179ed614c65a8e6a3cf8a611fc93fed3ba184"
+        factory: "0xfb8ed3485efa29a0e4bed93351dd51b59fc4b0f0"
+      - protocol: algebrav3-like
+        pool: "0x2a38e8b8bed38ebd296e94c16d2542e205254856"
+        factory: "0xd265f57c36ac60d3f7931ec5c7396966f0c246a7"
       - protocol: pancakev3
         pool: "0x04c8577958ccc170eb3d2cca76f9d51bc6e42d8f"
       - protocol: uniswapv3
@@ -29304,6 +29395,9 @@ pairs:
         protocol: uniswapv4
       - protocol: uniswapv4
         pool: "0xe018f09af38956affdfeab72c2cefbcd4e6fee44d09df7525ec9dba3e51356a5"
+      - protocol: algebrav3-like
+        pool: "0x7c60259292e56da3f2f2ab9b7a0016a7ad03e914"
+        factory: "0xd1bf4a24dc17da21410a7b047471e191ea538d43"
   - token0: "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
     token1: "0xdb0482cfad4789798623e64b15eeba01b16e917c"
     routers:
@@ -31239,6 +31333,13 @@ pairs:
         pool: "0xce2899b16743cfd5a954d8122d5e07f410305b1aebee39fd73d9f3b9ebf10c2f"
       - protocol: uniswapv4
         pool: "0xd0c4b0f03602ea9bbebafb9e0b3c18164fb0d7bf09ba06eaa5c1500d4a8f6f26"
+  - token0: "0xa27ec0006e59f245217ff08cd52a7e8b169e62d2"
+    token1: "0xdac17f958d2ee523a2206206994597c13d831ec7"
+    routers:
+      - protocol: algebrav3-like
+        pool: "0xfc6b05f3e5fcdd27995d6c17a71cf8e7a8f966d2"
+        factory: "0x44b7fbd4d87149efa5347c451e74b9fd18e89c55"
+        plugin: "0xf6efa8a05457465a120c49efb250902749e9c256"
   - token0: "0xa27ec0006e59f245217ff08cd52a7e8b169e62d2"
     token1: "0xfeec77e6206ce5d184ba749211ac26f3dfab806c"
     routers:
@@ -36186,6 +36287,9 @@ pairs:
   - token0: "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
     token1: "0xdac17f958d2ee523a2206206994597c13d831ec7"
     routers:
+      - protocol: algebrav3-like
+        pool: "0x915fd34cadd63907b51eb64dddc2eadd114a0bed"
+        factory: "0xfb8ed3485efa29a0e4bed93351dd51b59fc4b0f0"
       - protocol: uniswapv2-standard
         pool: "0x06da0fd433c1a5d7a4faa01111c044910a184553"
       - pool: "0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852"
@@ -36243,6 +36347,9 @@ pairs:
         pool_type_config: "0x8000137c"
       - protocol: uniswapv4
         pool: "0xab39de136ca17a8f5afa50b71ff9a7d0c37d94108de71f8c692537deac933ca5"
+      - protocol: algebrav3-like
+        pool: "0xa30dab616372d6f46b3d619d6b7c9bf050c98660"
+        factory: "0xd1bf4a24dc17da21410a7b047471e191ea538d43"
   - token0: "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
     token1: "0xdac5597cc18ffec5f3f5a59bc4974f4ea9273972"
     routers:
@@ -38320,6 +38427,13 @@ pairs:
     routers:
       - pool: "0x29c699485f9f45bf164960927f8136b6a8720ad5"
         protocol: uniswapv2-standard
+  - token0: "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+    token1: "0xf442ff10b8def89514560a66c0ad28777094636a"
+    routers:
+      - protocol: algebrav3-like
+        pool: "0x410df0cb8466359bbc3ba25308a4d09bcc011234"
+        factory: "0xd265f57c36ac60d3f7931ec5c7396966f0c246a7"
+        plugin: "0x95fae0f3a9e06c5c0d82a9748296c12c1437a1db"
   - token0: "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
     token1: "0xf46ccb9e08fb7e32eed560c87d5e583a59a43420"
     routers:
