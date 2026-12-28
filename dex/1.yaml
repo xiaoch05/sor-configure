@@ -10678,6 +10678,10 @@ pairs:
         duration: long
         maxTradeAmount: "2000000"
         assetType: stock
+      - protocol: uniswapv3
+        pool: "0xf1dc2c36d9d96e1f85ea8bf2d2c8bca293465c38"
+      - protocol: uniswapv4
+        pool: "0x1a10e9a7320a00e2f573ed6c7b944872881e136f13af20eccc24c147df5a0f8e"
   - token0: "0x43a1c598e350d6a35d3586c62cbaabeebc147401"
     token1: "0x4b8ee415f99fac038c38788255caff64181bfeb9"
     routers:
@@ -37919,6 +37923,11 @@ pairs:
     routers:
       - pool: "0xfc323c1727853872a85098ea89a6882853b708dd"
         protocol: standard-4626
+  - token0: "0xc9540e9cfec3e355957c8df2de227c41a89c713e"
+    token1: "0xdac17f958d2ee523a2206206994597c13d831ec7"
+    routers:
+      - protocol: uniswapv4
+        pool: "0x8d161d714f6947099ea447bb994fa69a5a149e7d57fc76761ae89a84e4d35325"
   - token0: "0xc9eef266834730340a55b6cc24621b31baf55581"
     token1: "0xdac17f958d2ee523a2206206994597c13d831ec7"
     routers:
@@ -38085,6 +38094,8 @@ pairs:
     routers:
       - pool: "0xd1d2eb1b1e90b638588728b4130137d262c87cae"
         protocol: bebop
+      - protocol: uniswapv4
+        pool: "0x050556208e9a94cf549acecab2a1b762ddcdb159e7c5153816b5c476c847d6f8"
   - token0: "0xd23c8f3cbafa711e5b17d7522ab3c51b0f2cd9a2"
     token1: "0xdac17f958d2ee523a2206206994597c13d831ec7"
     routers:
