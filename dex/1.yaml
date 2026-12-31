@@ -1933,6 +1933,11 @@ pairs:
         maxTradeAmount: "2000000"
         assetType: stock
   - token0: "0x0a6e7ba5042b38349e437ec6db6214aec7b35676"
+    token1: "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+    routers:
+      - protocol: uniswapv4
+        pool: "0x8592a6b99f79630f1df3781ee89149fbb12b01c7e1df0e82c4069981564cb409"
+  - token0: "0x0a6e7ba5042b38349e437ec6db6214aec7b35676"
     token1: "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
     routers:
       - protocol: uniswapv3
@@ -6815,6 +6820,8 @@ pairs:
         protocol: uniswapv3
       - pool: "0xfff8d5fff6ee3226fa2f5d7d5d8c3ff785be9c74"
         protocol: uniswapv2-standard
+      - protocol: uniswapv4
+        pool: "0x2cd88d89e2a7ff8447c47efdff8f1e530751fa95c6de4f881132c76f1f24f467"
   - token0: "0x26e78f7170d8cc3bd3865d37ce4c554b65b1c9ba"
     token1: "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
     routers:
@@ -9248,6 +9255,8 @@ pairs:
         protocol: bebop
       - pool: "0x43de4318b6eb91a7cf37975dbb574396a7b5b5c6"
         protocol: uniswapv2-standard
+      - protocol: uniswapv3
+        pool: "0x6cdff40fcad846328a8aa19ea928d3fa9412517f"
   - token0: "0x38e68a37e401f7271568cecaac63c6b1e19130b4"
     token1: "0xdac17f958d2ee523a2206206994597c13d831ec7"
     routers:
@@ -26360,6 +26369,8 @@ pairs:
     token1: "0xaeeaa594e7dc112d67b8547fe9767a02c15b5597"
     routers:
       - protocol: uniswapv4
+        pool: "0x0ddd1c2592bed6a360d3e13d6293e590a7b5dade86d1b24ba2585d8f99c0a75a"
+      - protocol: uniswapv4
         pool: "0x7b1d3760713e83fa5655089269d5c4100d712a1ae12a2203325bd05aaa36bd48"
   - token0: "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
     token1: "0xaf1157149ff040dad186a0142a796d901bef1cf1"
@@ -31503,6 +31514,8 @@ pairs:
         pool: "0x4b2cde9effaa15999010e66da016b2b2c949f747"
       - pool: "0xb36ec83d844c0579ec2493f10b2087e96bb65460"
         protocol: uniswapv2-standard
+      - protocol: uniswapv4
+        pool: "0xfc15d123407929674249135e70daeb4cc7497603410cd4198b30d0e1cfa4cc46"
   - token0: "0xb2617246d0c6c0087f18703d576831899ca94f01"
     token1: "0xdac17f958d2ee523a2206206994597c13d831ec7"
     routers:
