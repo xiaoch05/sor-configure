@@ -57716,6 +57716,11 @@ pairs:
         maxTradeAmount: "2000000"
         assetType: stock
   - token0: "0x55d398326f99059ff775485246999027b3197955"
+    token1: "0x5fad8f18bae1d1d46e662c9e8252f0dc42528745"
+    routers:
+      - protocol: uniswapv2-standard
+        pool: "0x1ba7ec549521525247b29cdb412e0a28913504cb"
+  - token0: "0x55d398326f99059ff775485246999027b3197955"
     token1: "0x5fb339393773414039295ea97a92614fed85d556"
     routers:
       - pool: "0x5fb339393773414039295ea97a92614fed85d556"
@@ -65409,6 +65414,8 @@ pairs:
     routers:
       - protocol: pancakev3
         pool: "0x7874f0ecd450a5f06acb85543fe1d0d48e1c525f"
+      - protocol: uniswapv4
+        pool: "0xa274fd61d69ad59393d75cf494ee364b41bb986db7b45731c319273e233710b9"
   - token0: "0x55d398326f99059ff775485246999027b3197955"
     token1: "0x9252bc319657ee0a8861e5cd39e8cdd57d847ea8"
     routers:
@@ -143338,6 +143345,11 @@ pairs:
     routers:
       - protocol: uniswapv2-standard
         pool: "0xbe4f4c6a2943fbd1921b1e957ad2d6badec7ffe4"
+  - token0: "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c"
+    token1: "0xdebaa696f6ed65c9d26d51f2afb2f323f3c058e1"
+    routers:
+      - protocol: uniswapv2-standard
+        pool: "0x61e66a6034dbfae634e722df8d2fc825caa68188"
   - token0: "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c"
     token1: "0xdebd6e2da378784a69dc6ec99fe254223b312287"
     routers:
